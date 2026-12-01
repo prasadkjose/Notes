@@ -114,8 +114,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 329.96484375,
-    "collapsed": true
+    "width": 329.96484375
   },
   "right": {
     "id": "0f0cb4cbec65a116",
@@ -234,8 +233,10 @@
   },
   "active": "100dc7dbab8ba6cb",
   "lastOpenFiles": [
-    "Obsidian Vault/private/Private Cloud Setup/SOPs/9. Caddy Reverse Proxy.md",
+    "Obsidian Vault/private/Private Cloud Setup/SOPs/6. Networking - Headscale in FLY.IO  Tailscale Meshnet for Podman Containers.md",
+    "Obsidian Vault/private/Private Cloud Setup/SOPs/5. Networking -  Tailscale Meshnet for Podman Containers.md",
     "Obsidian Vault/private/Private Cloud Setup/Kanban Progress.md",
+    "Obsidian Vault/private/Private Cloud Setup/SOPs/9. Caddy Reverse Proxy.md",
     "Obsidian Vault/private/Private Cloud Setup/Home Server Setup.md",
     "Obsidian Vault/private/Private Cloud Setup/SOPs/1. Tools and Setup of services SOP.md",
     "Obsidian Vault/private/Private Cloud Setup/SOPs/10. Offline Backups.md",
@@ -245,10 +246,8 @@
     "Obsidian Vault/private/Private Cloud Setup/Hardware Architecture.canvas",
     "Obsidian Vault/private/Private Cloud Setup/SOPs/9. Torrent Service.md",
     "Obsidian Vault/private/Private Cloud Setup/Private Cloud Setup.canvas",
-    "Obsidian Vault/private/Private Cloud Setup/SOPs/6. Networking - Headscale in FLY.IO  Tailscale Meshnet for Podman Containers.md",
     "Obsidian Vault/private/Private Cloud Setup/SOPs/4. System Monitoring setup.md",
     "Obsidian Vault/private/Private Cloud Setup/SOPs/6. System Management with Cockpit.md",
-    "Obsidian Vault/private/Private Cloud Setup/SOPs/5. Networking -  Tailscale Meshnet for Podman Containers.md",
     "Obsidian Vault/proot-apps/ghcr.io_linuxserver_proot-apps_obsidian/var/run/systemd/journal/streams/10:2758679",
     "Obsidian Vault/proot-apps/ghcr.io_linuxserver_proot-apps_obsidian/var/run/systemd/journal/streams/10:2748376",
     "Obsidian Vault/proot-apps/ghcr.io_linuxserver_proot-apps_obsidian/var/run/systemd/journal/streams/10:2748373",
